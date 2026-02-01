@@ -1,0 +1,86 @@
+{
+  "format": 1,
+  "restore": {
+    "/Users/rohangoparaju/Desktop/C#/U01121118_CEG755001_Assignment1/U01121118_CEG755001_Assignment1.csproj": {}
+  },
+  "projects": {
+    "/Users/rohangoparaju/Desktop/C#/U01121118_CEG755001_Assignment1/U01121118_CEG755001_Assignment1.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "/Users/rohangoparaju/Desktop/C#/U01121118_CEG755001_Assignment1/U01121118_CEG755001_Assignment1.csproj",
+        "projectName": "U01121118_CEG755001_Assignment1",
+        "projectPath": "/Users/rohangoparaju/Desktop/C#/U01121118_CEG755001_Assignment1/U01121118_CEG755001_Assignment1.csproj",
+        "packagesPath": "/Users/rohangoparaju/.nuget/packages/",
+        "outputPath": "/Users/rohangoparaju/Desktop/C#/U01121118_CEG755001_Assignment1/obj/",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "/Users/rohangoparaju/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net9.0"
+        ],
+        "sources": {
+          "/opt/homebrew/Cellar/dotnet/9.0.8/libexec/library-packs": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net9.0": {
+            "targetAlias": "net9.0",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.100"
+      },
+      "frameworks": {
+        "net9.0": {
+          "targetAlias": "net9.0",
+          "dependencies": {
+            "OpenCvSharp4": {
+              "target": "Package",
+              "version": "[4.11.0.20250507, )"
+            },
+            "OpenCvSharp4.runtime.osx.10.15-x64": {
+              "target": "Package",
+              "version": "[4.6.0.20230105, )"
+            },
+            "OpenCvSharp4.runtime.osx_arm64": {
+              "target": "Package",
+              "version": "[4.8.1-rc, )"
+            },
+            "OpenCvSharp4.runtime.win": {
+              "target": "Package",
+              "version": "[4.11.0.20250507, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/opt/homebrew/Cellar/dotnet/9.0.8/libexec/sdk/9.0.109/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    }
+  }
+}
